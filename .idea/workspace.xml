@@ -6,13 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="7b2d94fe-6642-4a01-b2c0-86b1966bc3f6" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/entity/Epic.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/entity/ProductBacklog.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/entity/SprintBacklog.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/entity/Task.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/entity/UserStory.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/entity/Utilisateur.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -83,11 +76,19 @@
       <option name="project" value="LOCAL" />
       <updated>1795866778132</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="projet framework start coding part and update structure">
+      <created>1796420235160</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796420235160</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="first commit projet ScrumEpic with spring boot framework" />
-    <option name="LAST_COMMIT_MESSAGE" value="first commit projet ScrumEpic with spring boot framework" />
+    <MESSAGE value="projet framework start coding part and update structure" />
+    <option name="LAST_COMMIT_MESSAGE" value="projet framework start coding part and update structure" />
   </component>
 </project>
